@@ -21,7 +21,7 @@ https://jmp2.uk/plu-63da365f60bc8f0008a50f44.m3u8
 https://jmp2.uk/plu-62ea43aa0c43540007f2db96.m3u8
 #EXTINF:-1 channel-id="64a3d96f060e830008af6745" tvg-id="64a3d96f060e830008af6745" tvg-chno="60" tvg-name="MovieSphere by Lionsgate" tvg-logo="https://images.pluto.tv/channels/64a3d96f060e830008af6745/colorLogoPNG.png" group-title="Movies",MovieSphere by Lionsgate
 https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
-#EXTINF:-1 channel-id="6aeb2344525f7ccedc0594c5" tvg-id="6aeb2344525f7ccedc0594c5" tvg-chno="2" tvg-name="Murder, She Wrote" tvg-logo="https://images.pluto.tv/channels/6aeb2344525f7ccedc0594c5/colorLogoPNG_1793812469082.png" group-title="Classic TV",Murder She Wrote
+#EXTINF:-1 channel-id="6aeb2344525f7ccedc0594c5" tvg-id="6aeb2344525f7ccedc0594c5" tvg-chno="3" tvg-name="Murder, She Wrote" tvg-logo="https://images.pluto.tv/channels/6aeb2344525f7ccedc0594c5/colorLogoPNG_1793812469082.png" group-title="Classic TV",Murder She Wrote
 https://jmp2.uk/plu-6aeb2344525f7ccedc0594c5.m3u8
 #EXTINF:-1 channel-id="63e20bd160bc8f0008b4c949" tvg-id="63e20bd160bc8f0008b4c949" tvg-chno="310" tvg-name="Perry Mason" tvg-logo="https://images.pluto.tv/channels/63e20bd160bc8f0008b4c949/colorLogoPNG.png" group-title="Classic TV",Perry Mason
 https://jmp2.uk/plu-63e20bd160bc8f0008b4c949.m3u8
@@ -41,6 +41,8 @@ https://jmp2.uk/plu-68d25c623175a2780d051d3a.m3u8
 https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8
 #EXTINF:-1 channel-id="62bdb0bcd707b9000739d2e5" tvg-id="62bdb0bcd707b9000739d2e5" tvg-chno="55" tvg-name="Pluto TV Drama Movies" tvg-logo="https://images.pluto.tv/channels/62bdb0bcd707b9000739d2e5/colorLogoPNG.png" group-title="Movies",Pluto TV Drama Movies
 https://jmp2.uk/plu-62bdb0bcd707b9000739d2e5.m3u8
+#EXTINF:-1 channel-id="66fe4f71b2ffb100080baae3" tvg-id="66fe4f71b2ffb100080baae3" tvg-chno="2" tvg-name="Pluto TV Hibernation Movies" tvg-logo="https://images.pluto.tv/channels/66fe4f71b2ffb100080baae3/colorLogoPNG.png" group-title="Movies",Pluto TV Hibernation Movies
+https://jmp2.uk/plu-66fe4f71b2ffb100080baae3.m3u8
 #EXTINF:-1 channel-id="62ea3f8a38acc80007072d26" tvg-id="62ea3f8a38acc80007072d26" tvg-chno="65" tvg-name="Pluto TV Horror" tvg-logo="https://images.pluto.tv/channels/62ea3f8a38acc80007072d26/colorLogoPNG.png" group-title="Movies",Pluto TV Horror
 https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8
 #EXTINF:-1 channel-id="69a9ae4d3bd16a4ed04240d7" tvg-id="69a9ae4d3bd16a4ed04240d7" tvg-chno="52" tvg-name="Pluto TV Retro Action Movies" tvg-logo="https://images.pluto.tv/channels/69a9ae4d3bd16a4ed04240d7/colorLogoPNG_1774879695281.png" group-title="Movies",Pluto TV Retro Action Movies
@@ -67,7 +69,7 @@ https://jmp2.uk/plu-6ae9d26e426c6f08411649d3.m3u8
 https://jmp2.uk/plu-64ca723a2bc49300081a8966.m3u8
 #EXTINF:-1 channel-id="62fb6da41afad500077e9178" tvg-id="62fb6da41afad500077e9178" tvg-chno="85" tvg-name="Thrillers 365" tvg-logo="https://images.pluto.tv/channels/62fb6da41afad500077e9178/colorLogoPNG.png" group-title="Movies",Thrillers 365
 https://jmp2.uk/plu-62fb6da41afad500077e9178.m3u8
-#EXTINF:-1 channel-id="6aeb2361201a26e8b11dae9e" tvg-id="6aeb2361201a26e8b11dae9e" tvg-chno="4" tvg-name="Universal Action" tvg-logo="https://images.pluto.tv/channels/6aeb2361201a26e8b11dae9e/colorLogoPNG_1793903818129.png" group-title="Classic TV",Universal Action
+#EXTINF:-1 channel-id="6aeb2361201a26e8b11dae9e" tvg-id="6aeb2361201a26e8b11dae9e" tvg-chno="5" tvg-name="Universal Action" tvg-logo="https://images.pluto.tv/channels/6aeb2361201a26e8b11dae9e/colorLogoPNG_1793903818129.png" group-title="Classic TV",Universal Action
 https://jmp2.uk/plu-6aeb2361201a26e8b11dae9e.m3u8
-#EXTINF:-1 channel-id="6aeb235c505ec141429edae4" tvg-id="6aeb235c505ec141429edae4" tvg-chno="5" tvg-name="Universal Crime" tvg-logo="https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png" group-title="Classic TV",Universal Crime
+#EXTINF:-1 channel-id="6aeb235c505ec141429edae4" tvg-id="6aeb235c505ec141429edae4" tvg-chno="6" tvg-name="Universal Crime" tvg-logo="https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png" group-title="Classic TV",Universal Crime
 https://jmp2.uk/plu-6aeb235c505ec141429edae4.m3u8
