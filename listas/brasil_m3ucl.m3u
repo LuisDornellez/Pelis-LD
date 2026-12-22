@@ -3,12 +3,12 @@
 https://www.rewindmusic.cl/senal/m3u/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="593" tvg-name="Agro Brasil TV" tvg-logo="https://cdn.m3u.cl/logo/593_Agro_Brasil_TV.png", Agro Brasil TV | BR
 https://live.agrobrasiltv.com.br/memfs/0f1f8f3d-96cb-4792-babe-c2169f30a577.m3u8?session=GxrnToeLVpURWXrzFL3puo&PlaylistM3UCL
-#EXTINF:-1 tvg-id="1028" tvg-name="ArarunaTV" tvg-logo="https://cdn.m3u.cl/logo/1028_ArarunaTV.png", ArarunaTV | BR
-https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="547" tvg-name="Classique TV" tvg-logo="https://cdn.m3u.cl/logo/547_Classique_TV.png", Classique TV | BR
 https://stmv1.srvif.com/classique/classique/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1718" tvg-name="Kanade Brasil" tvg-logo="https://cdn.m3u.cl/logo/1718_Kanade_Brasil.png", Kanade Brasil | BR
 https://streams.kanade.cl/webtv/kanadebr/index.m3u8?token=D3m0M3UCLWeb&PlaylistM3UCL
+#EXTINF:-1 tvg-id="583" tvg-name="Rede Brasil de Televisao" tvg-logo="https://cdn.m3u.cl/logo/583_Rede_Brasil_de_Televisao.png", Rede Brasil de Televisao | BR
+https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1307" tvg-name="Rede Mundo TV" tvg-logo="https://cdn.m3u.cl/logo/1307_Rede_Mundo_TV.png", Rede Mundo TV | BR
 https://stream.cdn.provider.play.virtual.tv.br/REDEMUNDOSP/index.fmp4.m3u8?token=TOP2929&PlaylistM3UCL
 #EXTINF:-1 tvg-id="551" tvg-name="TV Água Boa" tvg-logo="https://cdn.m3u.cl/logo/551_TV_Agua_Boa.png", TV Água Boa | BR
@@ -17,8 +17,6 @@ https://5a2b083e9f360.streamlock.net/tvaguaboa2/tvaguaboa2.sdp/playlist.m3u8?Pla
 https://59f2354c05961.streamlock.net:1443/redeatividade/_definst_/redeatividade/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1296" tvg-name="TV Curuça" tvg-logo="https://cdn.m3u.cl/logo/1296_TV_Curuca.png", TV Curuça | BR
 https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="531" tvg-name="TV Destak" tvg-logo="https://cdn.m3u.cl/logo/531_TV_Destak.png", TV Destak | BR
-https://video03.logicahost.com.br/pascoal/pascoal/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="536" tvg-name="TV Digital Birigui" tvg-logo="https://cdn.m3u.cl/logo/536_TV_Digital_Birigui.jpg", TV Digital Birigui | BR
 https://video03.logicahost.com.br/tvdigitalbirigui/tvdigitalbirigui/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="524" tvg-name="TV Grande Natal HDTV" tvg-logo="https://cdn.m3u.cl/logo/524_TV_Grande_Natal_HDTV.jpg", TV Grande Natal HDTV | BR
@@ -59,8 +57,6 @@ https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8?PlaylistM3UCL
 https://w2.manasat.com:443/kkids/smil:kkids.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="556" tvg-name="TV Aracati" tvg-logo="https://cdn.m3u.cl/logo/556_TV_Aracati.jpg", TV Aracati | BR
 https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="579" tvg-name="TV J.SID" tvg-logo="https://cdn.m3u.cl/logo/579_TV_J_SID.jpg", TV J.SID | BR
-https://video05.logicahost.com.br/tvjsid/tvjsid/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="771" tvg-name="Mundo de la Musica TV" tvg-logo="https://cdn.m3u.cl/logo/771_Mundo_de_la_Musica_TV.png", Mundo de la Musica TV | CL
 https://tv.arkeo.cl:1936/mundodelamusica/mundodelamusica/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="546" tvg-name="Top TV" tvg-logo="https://cdn.m3u.cl/logo/546_Top_TV.png", Top TV | BR
